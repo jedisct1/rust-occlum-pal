@@ -10,3 +10,4 @@ readme = "README.md"
 
 links = "occlum-pal"
 build = "build.rs"
+include = ["/src/**/*.rs", "/build.rs", "/README.md", "/LICENSE"]
